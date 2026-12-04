@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Riepiloghi</title>
+    <link>https://tomdelfo.github.io/audio-notes/</link>
+    <language>it</language>
+    <copyright>Tommaso Delfanti</copyright>
+    <description>Riepiloghi vocali delle newsletter e delle notizie sull'intelligenza artificiale, generati con voce sintetica.</description>
+    <itunes:author>Tommaso Delfanti</itunes:author>
+    <itunes:summary>Riepiloghi vocali delle newsletter e delle notizie sull'intelligenza artificiale.</itunes:summary>
+    <itunes:category text="News"/>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Riepilogo newsletter del 19 novembre 2026</title>
+      <description>Riepilogo vocale delle newsletter del 19 novembre 2026.</description>
+      <pubDate>Thu, 19 Nov 2026 07:15:00 +0100</pubDate>
+      <guid isPermaLink="false">riepilogo-newsletter-2026-11-19</guid>
+      <enclosure url="https://tomdelfo.github.io/audio-notes/episodes/riepilogo-newsletter-2026-11-19.mp3" length="1706586" type="audio/mpeg"/>
+      <itunes:duration>262</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
