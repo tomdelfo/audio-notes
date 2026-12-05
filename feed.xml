@@ -19,5 +19,14 @@
       <itunes:duration>262</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Riepilogo newsletter del 5 dicembre 2026</title>
+      <description>Riepilogo quotidiano delle newsletter del 4-5 dicembre 2026: condono e bilancio Ue, attacchi su Kiev, audizione Huang di Nvidia, Buffett, allarme crittografia post-quantistica.</description>
+      <pubDate>Sat, 05 Dec 2026 06:19:01 +0000</pubDate>
+      <guid isPermaLink="false">riepilogo-newsletter-2026-12-05</guid>
+      <enclosure url="https://tomdelfo.github.io/audio-notes/episodes/riepilogo-newsletter-2026-12-05.mp3" length="2489800" type="audio/mpeg"/>
+      <itunes:duration>376</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
