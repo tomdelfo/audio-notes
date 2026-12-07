@@ -28,5 +28,14 @@
       <itunes:duration>376</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Riepilogo newsletter del 7 dicembre 2026</title>
+      <description>Riepilogo delle newsletter del 7 dicembre 2026: politica italiana ed europea, Israele, Russia e Ucraina, economia e i post più significativi da Bluesky.</description>
+      <pubDate>Mon, 07 Dec 2026 07:18:56 +0000</pubDate>
+      <guid isPermaLink="false">riepilogo-newsletter-2026-12-07</guid>
+      <enclosure url="https://tomdelfo.github.io/audio-notes/episodes/riepilogo-newsletter-2026-12-07.mp3" length="1504336" type="audio/mpeg"/>
+      <itunes:duration>221</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
