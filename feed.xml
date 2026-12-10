@@ -64,5 +64,14 @@
       <itunes:duration>273</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Riepilogo newsletter del 10 dicembre 2026</title>
+      <description>Riepilogo giornaliero delle newsletter del 10 dicembre 2026: politica tedesca, Ucraina, Stati Uniti, economia, tecnologia e AI, diritti umani, cultura e sport. 9 email e 61 post Bluesky.</description>
+      <pubDate>Thu, 10 Dec 2026 06:36:08 +0000</pubDate>
+      <guid isPermaLink="false">riepilogo-newsletter-2026-12-10</guid>
+      <enclosure url="https://tomdelfo.github.io/audio-notes/episodes/riepilogo-newsletter-2026-12-10.mp3" length="2243494" type="audio/mpeg"/>
+      <itunes:duration>332</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
