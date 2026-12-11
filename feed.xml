@@ -96,5 +96,14 @@ Fine del riepilogo.</description>
       <itunes:duration>261</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Riepilogo news AI dell'11 dicembre 2026</title>
+      <description>Le notizie principali sull'intelligenza artificiale dal 4 all'11 dicembre 2026: crittografia, policy sui modelli, acquisizioni ed energia.</description>
+      <pubDate>Fri, 11 Dec 2026 08:28:14 +0000</pubDate>
+      <guid isPermaLink="false">news-ai-2026-12-11</guid>
+      <enclosure url="https://tomdelfo.github.io/audio-notes/episodes/news-ai-2026-12-11.mp3" length="1723578" type="audio/mpeg"/>
+      <itunes:duration>254</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
