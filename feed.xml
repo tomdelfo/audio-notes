@@ -105,5 +105,14 @@ Fine del riepilogo.</description>
       <itunes:duration>254</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Riepilogo newsletter del dodici dicembre duemilaventisei</title>
+      <description>Riepilogo delle newsletter di sabato 12 dicembre 2026: Ucraina e Israele, cronaca italiana, markets, intelligenza artificiale e cultura, da 9 email e 8 post Bluesky.</description>
+      <pubDate>Sat, 12 Dec 2026 06:55:33 +0000</pubDate>
+      <guid isPermaLink="false">riepilogo-newsletter-2026-12-12</guid>
+      <enclosure url="https://tomdelfo.github.io/audio-notes/episodes/riepilogo-newsletter-2026-12-12.mp3" length="1595985" type="audio/mpeg"/>
+      <itunes:duration>234</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
