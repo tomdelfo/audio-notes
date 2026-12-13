@@ -114,5 +114,14 @@ Fine del riepilogo.</description>
       <itunes:duration>234</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Riepilogo newsletter del tredici dicembre 2026</title>
+      <description>Le notizie principali del 12-13 dicembre 2026: tregue annunciate in Ucraina, attentato a Kiev, nuovo governo in Israele, Fed e mercati, politica italiana.</description>
+      <pubDate>Sun, 13 Dec 2026 07:06:40 +0000</pubDate>
+      <guid isPermaLink="false">riepilogo-newsletter-2026-12-13</guid>
+      <enclosure url="https://tomdelfo.github.io/audio-notes/episodes/riepilogo-newsletter-2026-12-13.mp3" length="2381699" type="audio/mpeg"/>
+      <itunes:duration>348</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
