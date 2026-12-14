@@ -123,5 +123,14 @@ Fine del riepilogo.</description>
       <itunes:duration>348</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Riepilogo newsletter del 14 dicembre 2026</title>
+      <description>Newsletter e Bluesky del 14 dicembre 2026: politica italiana e internazionale, guerra in Ucraina, mercati e watchlist.</description>
+      <pubDate>Mon, 14 Dec 2026 06:25:58 +0000</pubDate>
+      <guid isPermaLink="false">riepilogo-newsletter-2026-12-14</guid>
+      <enclosure url="https://tomdelfo.github.io/audio-notes/episodes/riepilogo-newsletter-2026-12-14.mp3" length="1684797" type="audio/mpeg"/>
+      <itunes:duration>244</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
