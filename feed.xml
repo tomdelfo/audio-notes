@@ -141,5 +141,14 @@ Fine del riepilogo.</description>
       <itunes:duration>255</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Riepilogo newsletter del sedici dicembre duemila ventisei</title>
+      <description>G20 di Miami e Putin, stallo Schlein-Conte, sanzioni UE alla Russia, dati macro cinesi e novità sull'intelligenza artificiale: 11 email e 44 post Bluesky.</description>
+      <pubDate>Wed, 16 Dec 2026 06:24:58 +0000</pubDate>
+      <guid isPermaLink="false">riepilogo-newsletter-2026-12-16</guid>
+      <enclosure url="https://tomdelfo.github.io/audio-notes/episodes/riepilogo-newsletter-2026-12-16.mp3" length="1717544" type="audio/mpeg"/>
+      <itunes:duration>253</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
