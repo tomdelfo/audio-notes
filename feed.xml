@@ -150,5 +150,14 @@ Fine del riepilogo.</description>
       <itunes:duration>253</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Riepilogo newsletter del diciassette dicembre duemilaventisei</title>
+      <description>Riepilogo delle newsletter del 17 dicembre 2026: politica italiana e tensioni nella maggioranza su Ucraina, G20 di Miami tra Trump e Xi, guerra in Ucraina, mercati e intelligenza artificiale.</description>
+      <pubDate>Thu, 17 Dec 2026 07:01:12 +0000</pubDate>
+      <guid isPermaLink="false">riepilogo-newsletter-2026-12-17</guid>
+      <enclosure url="https://tomdelfo.github.io/audio-notes/episodes/riepilogo-newsletter-2026-12-17.mp3" length="3038193" type="audio/mpeg"/>
+      <itunes:duration>440</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
