@@ -159,5 +159,14 @@ Fine del riepilogo.</description>
       <itunes:duration>440</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Riepilogo newsletter del diciotto dicembre duemilaventisei</title>
+      <description>Le notizie principali delle ultime 24 ore da newsletter e Bluesky: il Congresso Usa ribalta il veto di Trump sugli Epstein files, sanzioni Ue e accordo con l'Ucraina, guerra al giorno 1757, tassi Bce, previsioni AI per il 2027 e il piano Burnham nel Regno Unito.</description>
+      <pubDate>Fri, 18 Dec 2026 06:40:19 +0000</pubDate>
+      <guid isPermaLink="false">riepilogo-newsletter-2026-12-18</guid>
+      <enclosure url="https://tomdelfo.github.io/audio-notes/episodes/riepilogo-newsletter-2026-12-18.mp3" length="2021069" type="audio/mpeg"/>
+      <itunes:duration>291</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
