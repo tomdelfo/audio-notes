@@ -186,5 +186,14 @@ Fine del riepilogo.</description>
       <itunes:duration>253</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Riepilogo newsletter del ventidue dicembre duemila ventisei</title>
+      <description>Riepilogo delle newsletter del 22 dicembre 2026: Ucraina e Medio Oriente, politica italiana e americana, chip e intelligenza artificiale, sport. Cinque email e centoventotto post Bluesky analizzati.</description>
+      <pubDate>Tue, 22 Dec 2026 06:15:24 +0000</pubDate>
+      <guid isPermaLink="false">riepilogo-newsletter-2026-12-22</guid>
+      <enclosure url="https://tomdelfo.github.io/audio-notes/episodes/riepilogo-newsletter-2026-12-22.mp3" length="1815672" type="audio/mpeg"/>
+      <itunes:duration>265</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
