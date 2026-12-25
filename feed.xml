@@ -222,5 +222,14 @@ Fine del riepilogo.</description>
       <itunes:duration>18</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>TEST PIPELINE SENZA RENDER - Riepilogo news AI del 25 dicembre 2026</title>
+      <description>Episodio sintetico di test della pipeline senza Render per le news AI, inclusa la verifica della normalizzazione audio primaria. Nessuna notizia reale; contenuto destinato esclusivamente alla verifica tecnica.</description>
+      <pubDate>Fri, 25 Dec 2026 20:45:00 +0100</pubDate>
+      <guid isPermaLink="false">news-ai-2026-12-25-2045-senza-render</guid>
+      <enclosure url="https://tomdelfo.github.io/audio-notes/episodes/news-ai-2026-12-25-2045-senza-render.mp3" length="163776" type="audio/mpeg"/>
+      <itunes:duration>20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
