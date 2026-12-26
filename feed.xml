@@ -231,5 +231,14 @@ Fine del riepilogo.</description>
       <itunes:duration>20</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Riepilogo newsletter del 26/12/2026</title>
+      <description>Riepilogo del 26/12/2026: tregua in Ucraina e missili su Kyiv, tensioni su Cuba e sui chip, attacchi informatici,/messages di Natale, dalle newsletter e dai post Bluesky delle ultime 24 ore.</description>
+      <pubDate>Sat, 26 Dec 2026 09:41:32 +0000</pubDate>
+      <guid isPermaLink="false">riepilogo-newsletter-2026-12-26</guid>
+      <enclosure url="https://tomdelfo.github.io/audio-notes/episodes/riepilogo-newsletter-2026-12-26.mp3" length="2723328" type="audio/mpeg"/>
+      <itunes:duration>340</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
