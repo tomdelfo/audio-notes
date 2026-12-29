@@ -267,5 +267,14 @@ Fine del riepilogo.</description>
       <itunes:duration>324</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Riepilogo newsletter del 29 dicembre 2026</title>
+      <description>Riepilogo delle newsletter del 29 dicembre 2026: attacco statunitense a Cuba e reazioni internazionali, missile russo abbattuto dalla Finlandia, attacchi di droni su Kyiv, deficit commerciale Usa record, incriminazione di Megaspeed a Singapore, donne dell'anno del Corriere e finale di Musetti al Six Kings Slam.</description>
+      <pubDate>Tue, 29 Dec 2026 07:34:24 +0100</pubDate>
+      <guid isPermaLink="false">riepilogo-newsletter-2026-12-29-0630-senza-render</guid>
+      <enclosure url="https://tomdelfo.github.io/audio-notes/episodes/riepilogo-newsletter-2026-12-29-0630-senza-render.mp3" length="2034624" type="audio/mpeg"/>
+      <itunes:duration>254</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
