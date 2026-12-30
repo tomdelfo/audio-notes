@@ -276,5 +276,14 @@ Fine del riepilogo.</description>
       <itunes:duration>254</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Riepilogo newsletter del 30 dicembre 2026</title>
+      <description>Riepilogo delle newsletter del 30 dicembre 2026: legge di bilancio 2027 approvata in via definitiva, isolamento degli Stati Uniti dopo l'attacco a Cuba, Ucraina tra scambio di prigionieri e warning di nuovi attacchi, applicazione del regolamento Eudr alle imprese.</description>
+      <pubDate>Wed, 30 Dec 2026 06:50:40 +0100</pubDate>
+      <guid isPermaLink="false">riepilogo-newsletter-2026-12-30-0630-senza-render</guid>
+      <enclosure url="https://tomdelfo.github.io/audio-notes/episodes/riepilogo-newsletter-2026-12-30-0630-senza-render.mp3" length="1758144" type="audio/mpeg"/>
+      <itunes:duration>220</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
