@@ -294,5 +294,14 @@ Fine del riepilogo.</description>
       <itunes:duration>138</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Riepilogo newsletter del 1 gennaio 2027</title>
+      <description>Riepilogo quotidiano delle newsletter e dei post Bluesky seguiti: Ucraina e scambio di prigionieri, escalation russa in Europa, intelligenza artificiale e lavoro secondo il Financial Times, pedaggi autostradali italiani e bando sul tabacco nel Regno Unito.</description>
+      <pubDate>Fri, 01 Jan 2027 06:50:48 +0100</pubDate>
+      <guid isPermaLink="false">riepilogo-newsletter-2027-01-01-0630-senza-render</guid>
+      <enclosure url="https://tomdelfo.github.io/audio-notes/episodes/riepilogo-newsletter-2027-01-01-0630-senza-render.mp3" length="766848" type="audio/mpeg"/>
+      <itunes:duration>96</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
